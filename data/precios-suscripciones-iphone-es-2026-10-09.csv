@@ -1,0 +1,46 @@
+service,plan,period,app_store_price_eur,web_price_eur_vat_incl,difference_pct,app_store_checked,web_checked,web_source,note
+Claude,Max 5x,monthly,149.99,108.90,37.7,2026-10-09,2026-10-09,claude.com/es/pricing,"web ""from 90"" excl. VAT + 21% IVA"
+YouTube Premium,Lite,monthly,11.99,8.99,33.4,2026-10-09,2026-10-09,youtube.com/premium,
+YouTube Premium,Individual,monthly,20.99,15.99,31.3,2026-10-09,2026-10-09,youtube.com/premium,
+YouTube Premium,Family,monthly,38.99,29.99,30.0,2026-10-09,2026-10-09,youtube.com/premium/family,
+Claude,Pro,annual,249.99,217.80,14.8,2026-10-09,2026-10-09,claude.com/es/pricing,web 180.00 excl. VAT + 21% IVA
+Life360,Gold,monthly,10.99,9.99,10.0,2026-10-09,2026-10-09,life360.com/en-eu/plans-pricing,"EU page, not Spain-specific"
+1Password,Families,monthly,7.49,6.99,7.2,2026-10-09,2026-10-09,1password.com/es/pricing/personal?currency=eur,
+Claude,Pro,monthly,22.00,21.78,1.0,2026-10-09,2026-10-09,claude.com/es/pricing,web 18.00 excl. VAT + 21% IVA
+1Password,Individual,annual,43.90,43.80,0.2,2026-10-09,2026-10-09,1password.com/es/pricing/personal?currency=eur,"regular price, not first-year discount"
+Babbel,"All languages, 12 months",annual,95.99,95.88,0.1,2026-10-09,2026-10-09,my.babbel.com/es/prices,
+Disney+,Prémium,annual,159.99,159.90,0.1,2026-10-09,2026-10-09,disneyplus.com/es-es,
+Dropbox,Plus,annual,119.99,119.88,0.1,2026-10-09,2026-10-09,dropbox.com/es_ES/plans,
+1Password,Families,annual,69.00,69.00,0.0,2026-10-09,2026-10-09,1password.com/es/pricing/personal?currency=eur,"regular price, not first-year discount"
+1Password,Individual,monthly,4.39,4.39,0.0,2026-10-09,2026-10-09,1password.com/es/pricing/personal?currency=eur,
+AllTrails,Plus,annual,19.99,19.99,0.0,2026-10-09,2026-10-09,alltrails.com/es/plans,
+ChatGPT,Plus,monthly,22.99,23.00,-0.0,2026-10-09,2026-10-09,chatgpt.com/es-ES/pricing,
+Disney+,Estándar,monthly,10.99,10.99,0.0,2026-10-09,2026-10-09,disneyplus.com/es-es,"regular price, not 6-month offer"
+Disney+,Estándar con anuncios,monthly,6.99,6.99,0.0,2026-10-09,2026-10-09,disneyplus.com/es-es,"regular price, not 6-month offer"
+Disney+,Prémium,monthly,15.99,15.99,0.0,2026-10-09,2026-10-09,disneyplus.com/es-es,"regular price, not 6-month offer"
+Dropbox,Plus,monthly,11.99,11.99,0.0,2026-10-09,2026-10-09,dropbox.com/es_ES/plans,
+Google One,100 GB,monthly,1.99,1.99,0.0,2026-10-09,2026-10-09,one.google.com/about/plans?hl=es&gl=ES,
+Google One,100 GB,annual,19.99,19.99,0.0,2026-10-09,2026-10-09,one.google.com/about/plans?hl=es&gl=ES,
+Google One,Google AI Plus (2 TB),monthly,9.99,9.99,0.0,2026-10-09,2026-10-09,one.google.com/about/plans?hl=es&gl=ES,
+HBO Max,Básico con anuncios,monthly,6.99,6.99,0.0,2026-10-09,2026-10-09,hbomax.com/es/es,
+HBO Max,Básico con anuncios,annual,69.90,69.90,0.0,2026-10-09,2026-10-09,hbomax.com/es/es,
+HBO Max,Estándar,monthly,10.99,10.99,0.0,2026-10-09,2026-10-09,hbomax.com/es/es,
+HBO Max,Estándar,annual,109.00,109.00,0.0,2026-10-09,2026-10-09,hbomax.com/es/es,
+HBO Max,Premium,monthly,15.99,15.99,0.0,2026-10-09,2026-10-09,hbomax.com/es/es,
+HBO Max,Premium,annual,159.00,159.00,0.0,2026-10-09,2026-10-09,hbomax.com/es/es,
+Life360,Silver,monthly,5.99,5.99,0.0,2026-10-09,2026-10-09,life360.com/en-eu/plans-pricing,"EU page, not Spain-specific"
+Microsoft 365,Family,monthly,13.00,13.00,0.0,2026-10-09,2026-10-09,microsoft.com/es-es/microsoft-365/buy/compare-all-microsoft-365-products,
+Microsoft 365,Family,annual,129.00,129.00,0.0,2026-10-09,2026-10-09,microsoft.com/es-es/microsoft-365/buy/compare-all-microsoft-365-products,
+Microsoft 365,Personal,monthly,10.00,10.00,0.0,2026-10-09,2026-10-09,microsoft.com/es-es/microsoft-365/buy/compare-all-microsoft-365-products,
+Microsoft 365,Personal,annual,99.00,99.00,0.0,2026-10-09,2026-10-09,microsoft.com/es-es/microsoft-365/buy/compare-all-microsoft-365-products,
+Microsoft 365,Premium,monthly,22.00,22.00,0.0,2026-10-09,2026-10-09,microsoft.com/es-es/microsoft-365/buy/compare-all-microsoft-365-products,
+MyFitnessPal,Premium,monthly,9.99,9.99,0.0,2026-10-09,2026-10-09,myfitnesspal.com/es/premium,app also lists 21.99 monthly
+MyFitnessPal,Premium,annual,49.99,49.99,0.0,2026-10-09,2026-10-09,myfitnesspal.com/es/premium,app also lists 87.99 yearly
+Netflix,Estándar,monthly,14.99,14.99,0.0,2026-10-09,2026-10-09,help.netflix.com/es-es/node/24926,Apple billing closed to new/rejoining members
+Netflix,Premium,monthly,21.99,21.99,0.0,2026-10-09,2026-10-09,help.netflix.com/es-es/node/24926,Apple billing closed to new/rejoining members
+Strava,Subscription,monthly,7.99,7.99,0.0,2026-10-09,2026-10-09,strava.com/pricing,
+Strava,Subscription,annual,49.99,49.99,0.0,2026-10-09,2026-10-09,strava.com/pricing,
+Todoist,Pro,annual,59.99,60.00,-0.0,2026-10-09,2026-10-09,todoist.com/es/pricing,
+ChatGPT,Go,monthly,7.99,8.00,-0.1,2026-10-09,2026-10-09,chatgpt.com/es-ES/pricing,
+Todoist,Pro,monthly,6.99,7.00,-0.1,2026-10-09,2026-10-09,todoist.com/es/pricing,
+Microsoft 365,Basic,monthly,1.99,2.00,-0.5,2026-10-09,2026-10-09,microsoft.com/es-es/microsoft-365/onedrive/onedrive-plans-and-pricing,

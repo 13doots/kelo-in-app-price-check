@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Kelo In-App Price Check: in-app vs web subscription prices on iPhone"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "Kelo"
+    website: "https://trykelo.app/"
+url: "https://trykelo.app/blog/iphone-subscription-prices/"
+repository-code: "https://github.com/13doots/kelo-in-app-price-check"
+license: CC-BY-4.0
+date-released: "2026-10-09"
+keywords:
+  - subscriptions
+  - App Store
+  - in-app purchase
+  - pricing
+  - iPhone

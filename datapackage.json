@@ -1,0 +1,13 @@
+{
+  "name": "kelo-in-app-price-check",
+  "title": "Kelo In-App Price Check: in-app vs web subscription prices on iPhone",
+  "description": "Price of the same subscription plan inside the iPhone app (App Store in-app purchase) and on the company's own website, with the date and source of each reading. United States and Spain, October 2026.",
+  "homepage": "https://trykelo.app/blog/iphone-subscription-prices/",
+  "licenses": [{"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0"}],
+  "contributors": [{"title": "Kelo", "path": "https://trykelo.app/", "role": "author"}],
+  "keywords": ["subscriptions", "App Store", "in-app purchase", "pricing", "iPhone"],
+  "resources": [
+    {"name": "us-2026-10-09", "path": "data/iphone-subscription-prices-us-2026-10-09.csv", "format": "csv", "mediatype": "text/csv"},
+    {"name": "es-2026-10-09", "path": "data/precios-suscripciones-iphone-es-2026-10-09.csv", "format": "csv", "mediatype": "text/csv"}
+  ]
+}

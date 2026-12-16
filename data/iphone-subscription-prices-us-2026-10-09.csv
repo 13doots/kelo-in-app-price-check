@@ -1,0 +1,67 @@
+service,plan,period,app_store_price_usd,web_price_usd,difference_pct,app_store_checked,web_checked,web_source
+X,Premium,monthly,11.00,8.00,37.5,2026-10-09,2026-10-09,https://help.x.com/en/using-x/x-premium-faq
+X,Premium,annual,114.99,84.00,36.9,2026-10-09,2026-10-09,https://help.x.com/en/using-x/x-premium-faq
+YouTube Premium,Individual,monthly,20.99,15.99,31.3,2026-10-09,2026-09-19,youtube.com/premium
+YouTube Premium,Family,monthly,34.99,26.99,29.6,2026-10-09,2026-09-19,youtube.com/premium
+Claude,Max 20x,monthly,249.99,200.00,25.0,2026-10-09,2026-10-09,https://support.claude.com/en/articles/11049741-what-is-the-max-plan
+Claude,Max 5x,monthly,124.99,100.00,25.0,2026-10-09,2026-10-09,claude.com/pricing
+Claude,Pro,annual,214.99,200.00,7.5,2026-10-09,2026-10-09,claude.com/pricing
+Babbel,"All Languages, 12 months",annual,107.99,107.40,0.5,2026-10-09,2026-09-23,https://my.babbel.com/en/prices
+1Password,Families,annual,71.99,71.88,0.2,2026-10-09,2026-10-09,https://1password.com/pricing/personal?currency=usd
+1Password,Individual,annual,47.99,47.88,0.2,2026-10-09,2026-10-09,https://1password.com/pricing/personal?currency=usd
+1Password,Teams Starter Pack (10 members),annual,299.99,299.40,0.2,2026-10-09,2026-10-09,https://1password.com/pricing/business?currency=usd
+1Password,Families,monthly,7.99,7.99,0.0,2026-10-09,2026-10-09,https://1password.com/pricing/personal?currency=usd
+1Password,Individual,monthly,4.99,4.99,0.0,2026-10-09,2026-10-09,https://1password.com/pricing/personal?currency=usd
+AllTrails,Plus,annual,35.99,35.99,0.0,2026-10-09,2026-09-19,alltrails.com/plans
+ChatGPT,Go,monthly,8.00,8.00,0.0,2026-10-09,2026-10-09,https://openai.com/index/introducing-chatgpt-go/
+Claude,Pro,monthly,20.00,20.00,0.0,2026-10-09,2026-10-09,claude.com/pricing
+Discord,Nitro,monthly,9.99,9.99,0.0,2026-10-09,2026-10-09,https://discord.com/nitro
+Discord,Nitro,annual,99.99,99.99,0.0,2026-10-09,2026-09-23,https://discord.com/blog/beginners-guide-to-nitro
+Discord,Nitro Basic,monthly,2.99,2.99,0.0,2026-10-09,2026-10-09,https://discord.com/nitro
+Disney+,Basic (Disney+ With Ads),monthly,12.49,12.49,0.0,2026-10-09,2026-10-09,https://www.disneyplus.com/
+Disney+,"Disney+, Hulu Bundle (Duo Basic, both with ads)",monthly,12.99,12.99,0.0,2026-10-09,2026-10-09,https://www.disneyplus.com/
+Disney+,"Disney+, Hulu Bundle Premium (both no ads)",monthly,21.99,21.99,0.0,2026-10-09,2026-10-09,https://www.disneyplus.com/
+Disney+,Premium (No Ads),monthly,21.49,21.49,0.0,2026-10-09,2026-10-09,https://www.disneyplus.com/
+Disney+,Premium (No Ads),annual,214.99,214.99,0.0,2026-10-09,2026-10-09,https://www.disneyplus.com/
+Dropbox,Family,monthly,19.99,19.99,0.0,2026-10-09,2026-09-23,https://www.dropbox.com/buy?billing=monthly
+Dropbox,Plus,monthly,11.99,11.99,0.0,2026-10-09,2026-10-09,https://www.dropbox.com/plans?billing=monthly
+Google One,Basic (100 GB),monthly,1.99,1.99,0.0,2026-10-09,2026-10-09,https://one.google.com/about/plans?hl=en-US&gl=US
+Google One,Basic (100 GB),annual,19.99,19.99,0.0,2026-10-09,2026-09-23,https://one.google.com/about/plans?hl=en-US&gl=US
+Google One,Google AI Plus (2 TB),monthly,9.99,9.99,0.0,2026-10-09,2026-10-09,https://one.google.com/about/plans?hl=en-US&gl=US
+HBO Max,Basic with Ads,monthly,10.99,10.99,0.0,2026-10-09,2026-10-09,https://help.hbomax.com/us/Answer/Detail/000002547
+HBO Max,Basic with Ads,annual,109.99,109.99,0.0,2026-10-09,2026-10-09,https://help.hbomax.com/us/Answer/Detail/000002547
+HBO Max,Premium,monthly,22.99,22.99,0.0,2026-10-09,2026-10-09,https://help.hbomax.com/us/Answer/Detail/000002547
+HBO Max,Premium,annual,229.99,229.99,0.0,2026-10-09,2026-10-09,https://help.hbomax.com/us/Answer/Detail/000002547
+HBO Max,Standard,monthly,18.49,18.49,0.0,2026-10-09,2026-10-09,https://help.hbomax.com/us/Answer/Detail/000002547
+HBO Max,Standard,annual,184.99,184.99,0.0,2026-10-09,2026-10-09,https://help.hbomax.com/us/Answer/Detail/000002547
+Headspace,Headspace (standard subscription),monthly,12.99,12.99,0.0,2026-10-09,2026-09-23,https://checkout.headspace.com/checkout?voucherCode=B2C7DMONTHLY&origin=navigation
+Headspace,Headspace (standard subscription),annual,69.99,69.99,0.0,2026-10-09,2026-10-09,https://www.headspace.com/sleep-app
+Hulu,Hulu (No Ads) / Hulu Premium,monthly,21.49,21.49,0.0,2026-10-09,2026-10-09,https://help.hulu.com/article/hulu-how-much-does-hulu-cost
+Hulu,Hulu (With Ads),monthly,12.49,12.49,0.0,2026-10-09,2026-10-09,https://help.hulu.com/article/hulu-how-much-does-hulu-cost
+Life360,Gold,monthly,16.99,16.99,0.0,2026-10-09,2026-10-09,life360.com/plans-pricing
+Life360,Silver,monthly,9.99,9.99,0.0,2026-10-09,2026-10-09,life360.com/plans-pricing
+Microsoft 365,Microsoft 365 Basic,monthly,1.99,1.99,0.0,2026-10-09,2026-10-09,https://www.microsoft.com/en-us/microsoft-365/basic
+Microsoft 365,Microsoft 365 Family,monthly,12.99,12.99,0.0,2026-10-09,2026-10-09,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+Microsoft 365,Microsoft 365 Family,annual,129.99,129.99,0.0,2026-09-23,2026-10-09,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+Microsoft 365,Microsoft 365 Personal,monthly,9.99,9.99,0.0,2026-10-09,2026-10-09,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+Microsoft 365,Microsoft 365 Personal,annual,99.99,99.99,0.0,2026-10-09,2026-10-09,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+Microsoft 365,Microsoft 365 Premium,monthly,19.99,19.99,0.0,2026-10-09,2026-10-09,https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
+MyFitnessPal,Premium,monthly,19.99,19.99,0.0,2026-10-09,2026-10-09,https://www.myfitnesspal.com/premium?legacy=true
+MyFitnessPal,Premium,annual,79.99,79.99,0.0,2026-10-09,2026-10-09,myfitnesspal.com/premium
+Netflix,Premium,monthly,26.99,26.99,0.0,2026-10-09,2026-10-09,help.netflix.com/en/node/24926
+Netflix,Standard,monthly,19.99,19.99,0.0,2026-10-09,2026-10-09,help.netflix.com/en/node/24926
+Paramount+,Essential,monthly,8.99,8.99,0.0,2026-10-09,2026-10-09,https://www.paramountplus.com/account/signup/pickplan/
+Paramount+,Premium,monthly,13.99,13.99,0.0,2026-10-09,2026-10-09,https://www.paramountplus.com/
+Peacock,Apple TV and Peacock Premium (bundle),monthly,17.99,17.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/price-increase
+Peacock,Apple TV and Peacock Premium Plus (bundle),monthly,22.99,22.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/price-increase
+Peacock,Premium,monthly,12.99,12.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/how-much-does-a-peacock-subscription-cost
+Peacock,Premium,annual,129.99,129.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/how-much-does-a-peacock-subscription-cost
+Peacock,Premium Plus,monthly,19.99,19.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/how-much-does-a-peacock-subscription-cost
+Peacock,Premium Plus,annual,199.99,199.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/how-much-does-a-peacock-subscription-cost
+Peacock,Select,monthly,8.99,8.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/how-much-does-a-peacock-subscription-cost
+Peacock,Select,annual,89.99,89.99,0.0,2026-10-09,2026-10-09,https://www.peacocktv.com/help/article/how-much-does-a-peacock-subscription-cost
+Strava,Subscription,monthly,11.99,11.99,0.0,2026-10-09,2026-10-09,strava.com/pricing
+Strava,Subscription,annual,79.99,79.99,0.0,2026-10-09,2026-10-09,strava.com/pricing
+Todoist,Pro,annual,59.99,60.00,-0.0,2026-10-09,2026-10-09,https://www.todoist.com/help/articles/todoist-plans-pricing-and-billing-faq-Vq2z0HWL6
+ChatGPT,Plus,monthly,19.99,20.00,-0.1,2026-10-09,2026-10-09,chatgpt.com/pricing
+Todoist,Pro,monthly,6.99,7.00,-0.1,2026-10-09,2026-10-09,https://www.todoist.com/help/articles/todoist-plans-pricing-and-billing-faq-Vq2z0HWL6
